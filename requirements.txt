@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+kmodes
+matplotlib
+seaborn
+plotly
+joblib
+jupyter
